@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tesla Model 3 Performance Visualizer</title>
+  </head>
+  <body>
+    <main id="app">
+      <section class="stage" aria-label="Interactive 3D Tesla Model 3 Performance visualization">
+        <canvas id="scene"></canvas>
+        <div class="view-controls" aria-hidden="true">
+          <span>Drag to rotate</span>
+          <span>Scroll to zoom</span>
+        </div>
+      </section>
+
+      <aside class="details-panel" aria-label="Model 3 Performance details">
+        <p class="eyebrow">Tesla Model 3</p>
+        <h1>Performance AWD</h1>
+        <p class="summary">
+          Quicksilver-style metallic finish, black 20-inch performance wheels,
+          red calipers, carbon rear lip, tinted glass roof, and white premium
+          interior.
+        </p>
+
+        <dl class="spec-grid">
+          <div>
+            <dt>0-60 mph</dt>
+            <dd>2.9 s</dd>
+          </div>
+          <div>
+            <dt>Est. range</dt>
+            <dd>309 mi</dd>
+          </div>
+          <div>
+            <dt>Top speed</dt>
+            <dd>163 mph</dd>
+          </div>
+          <div>
+            <dt>Drive</dt>
+            <dd>Dual Motor AWD</dd>
+          </div>
+        </dl>
+
+        <ul class="feature-list">
+          <li>Most powerful Model 3 Performance drive unit</li>
+          <li>Adaptive damping and Track Mode V3</li>
+          <li>Performance seats with white premium upholstery</li>
+          <li>15.4-inch front display and rear passenger display</li>
+          <li>Performance brakes with red calipers</li>
+        </ul>
+
+        <a class="source-link" href="https://www.tesla.com/model3" target="_blank" rel="noreferrer">
+          Specs sourced from Tesla
+        </a>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

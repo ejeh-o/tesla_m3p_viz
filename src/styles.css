@@ -64,17 +64,80 @@ body {
   line-height: 1;
 }
 
+.config-controls {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 48px minmax(172px, auto) 48px;
+  gap: 10px;
+  align-items: center;
+  transform: translateX(-50%);
+}
+
+.config-button {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 50%;
+  color: #f8fbff;
+  background: rgba(10, 12, 14, 0.58);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.26);
+  backdrop-filter: blur(20px);
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+.config-button:hover {
+  border-color: rgba(255, 255, 255, 0.46);
+  background: rgba(21, 25, 29, 0.72);
+  transform: translateY(-1px);
+}
+
+.config-button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.config-button span {
+  margin-top: -2px;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.config-label {
+  min-width: 0;
+  padding: 11px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.88);
+  background: rgba(12, 14, 16, 0.46);
+  backdrop-filter: blur(20px);
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+}
+
 .details-panel {
   align-self: stretch;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 22px;
-  padding: 44px 34px;
+  gap: 12px;
+  padding: 24px 34px;
   border-left: 1px solid rgba(255, 255, 255, 0.16);
   background: rgba(9, 11, 13, 0.74);
   box-shadow: -24px 0 80px rgba(0, 0, 0, 0.28);
   backdrop-filter: blur(24px);
+  overflow-y: auto;
 }
 
 .eyebrow {
@@ -87,17 +150,24 @@ body {
 }
 
 h1 {
-  margin: -14px 0 0;
-  font-size: 42px;
+  margin: -8px 0 0;
+  font-size: 40px;
   line-height: 0.98;
   letter-spacing: 0;
+}
+
+.config-name {
+  margin: -6px 0 0;
+  color: #f2f5f6;
+  font-size: 13px;
+  font-weight: 760;
 }
 
 .summary {
   margin: 0;
   color: #c7cdd0;
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: 14px;
+  line-height: 1.45;
 }
 
 .spec-grid {
@@ -108,8 +178,8 @@ h1 {
 }
 
 .spec-grid div {
-  min-height: 86px;
-  padding: 14px;
+  min-height: 72px;
+  padding: 12px 14px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.07);
@@ -122,19 +192,19 @@ dt {
 }
 
 dd {
-  margin: 9px 0 0;
+  margin: 6px 0 0;
   color: #ffffff;
-  font-size: 25px;
+  font-size: 23px;
   font-weight: 780;
 }
 
 .feature-list {
   display: grid;
-  gap: 10px;
+  gap: 7px;
   margin: 0;
   padding: 0;
   color: #e6e9ea;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.35;
   list-style: none;
 }
@@ -174,7 +244,7 @@ dd {
   }
 
   .details-panel {
-    padding: 26px 22px 30px;
+    padding: 24px 22px 28px;
     border-top: 1px solid rgba(255, 255, 255, 0.16);
     border-left: 0;
   }
@@ -186,5 +256,21 @@ dd {
   .view-controls {
     left: 18px;
     bottom: 18px;
+  }
+
+  .config-controls {
+    bottom: 16px;
+    grid-template-columns: 44px minmax(132px, auto) 44px;
+  }
+
+  .config-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .config-label {
+    max-width: 48vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }

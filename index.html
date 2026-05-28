@@ -9,6 +9,15 @@
     <main id="app">
       <section class="stage" aria-label="Interactive 3D Tesla Model 3 Performance visualization">
         <canvas id="scene"></canvas>
+        <div class="config-controls" aria-label="Configuration controls">
+          <button class="config-button" type="button" data-config-step="-1" aria-label="Previous configuration">
+            <span aria-hidden="true">&lsaquo;</span>
+          </button>
+          <span class="config-label" id="configLabel">Quicksilver + White Interior</span>
+          <button class="config-button" type="button" data-config-step="1" aria-label="Next configuration">
+            <span aria-hidden="true">&rsaquo;</span>
+          </button>
+        </div>
         <div class="view-controls" aria-hidden="true">
           <span>Drag to rotate</span>
           <span>Scroll to zoom</span>
@@ -18,7 +27,8 @@
       <aside class="details-panel" aria-label="Model 3 Performance details">
         <p class="eyebrow">Tesla Model 3</p>
         <h1>Performance AWD</h1>
-        <p class="summary">
+        <p class="config-name" id="panelConfigName">Quicksilver + White Interior</p>
+        <p class="summary" id="panelSummary">
           Quicksilver-style metallic finish, black 20-inch performance wheels,
           red calipers, carbon rear lip, tinted glass roof, and white premium
           interior.
@@ -46,7 +56,7 @@
         <ul class="feature-list">
           <li>Most powerful Model 3 Performance drive unit</li>
           <li>Adaptive damping and Track Mode V3</li>
-          <li>Performance seats with white premium upholstery</li>
+          <li>Performance seats with premium upholstery</li>
           <li>15.4-inch front display and rear passenger display</li>
           <li>Performance brakes with red calipers</li>
         </ul>
